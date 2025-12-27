@@ -22,6 +22,6 @@ test('TC_08 Verify Checkout with One-Character Names', async ({ page }) => {
 
   await basket.continueCheckout();
 
-  // Boundary behaviour: checkout is blocked
+  
   await expect(page).toHaveURL(/basket/);
 });

@@ -22,7 +22,7 @@ test.describe('Checkout', () => {
 
     await basket.continueCheckout();
 
-    // stays on basket page (blocked)
+    
     await expect(page).toHaveURL(/basket/);
   });
 });

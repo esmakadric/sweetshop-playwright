@@ -8,6 +8,6 @@ test.describe('Smoke - Navigation', () => {
     await page.goto('https://sweetshop.netlify.app/login');
     await home.clickLogo();
 
-    await expect(page).toHaveURL('https://sweetshop.netlify.app/');
+    await expect(page).toHaveURL(/sweetshop\.netlify\.app\/$/);
   });
 });

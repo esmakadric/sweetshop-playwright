@@ -2,7 +2,7 @@ export class LoginPage {
   constructor(page) {
     this.page = page;
 
-    // ✅ koristimo label tekst (najsigurnije)
+    
     this.email = page.getByLabel('Email address');
     this.password = page.getByLabel('Password');
     this.loginButton = page.getByRole('button', { name: 'Login' });

@@ -6,7 +6,7 @@ export class BasketPage {
     this.emptyBasketLink = page.getByText('Empty Basket');
     this.continueCheckoutBtn = page.getByText('Continue to checkout');
 
-    // ⚠️ Skip radio buttons (0,1)
+    
     const inputs = page.locator('input');
 
     this.firstName = inputs.nth(2);
